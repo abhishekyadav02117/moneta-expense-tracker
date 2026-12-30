@@ -1,0 +1,3 @@
+export default function LoadingState() {
+  return <div className="space-y-4" aria-label="Loading expenses"><div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">{[1,2,3,4].map((n) => <div key={n} className="h-36 animate-pulse rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-[#1a1e29]" />)}</div><div className="h-28 animate-pulse rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-[#1a1e29]" /><div className="h-72 animate-pulse rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-[#1a1e29]" /></div>;
+}

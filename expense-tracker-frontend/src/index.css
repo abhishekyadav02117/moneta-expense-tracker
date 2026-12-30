@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* Enable manual dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Global styles */
+:root {
+    font-family: "DM Sans", sans-serif;
+    color: #202334;
+    background: #f7f8fc;
+    font-synthesis: none;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.font-display {
+    font-family: "Manrope", sans-serif;
+}
+
+/* Dark theme */
+.dark {
+    color: #edf0fa;
+}
+
+.dark body {
+    background: #11131b;
+    color: #edf0fa;
+}
+
+/* Text selection */
+::selection {
+    background: #dfe3ff;
+    color: #393cb7;
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #c9ccda;
+    border-radius: 99px;
+}
