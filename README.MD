@@ -31,7 +31,7 @@ node index.js
 
 The backend server will run at: http://localhost:5006
 
-3. Set up the Frontend
+### 3. Set up the Frontend
 
 Open a frontend integrated terminal:
 
