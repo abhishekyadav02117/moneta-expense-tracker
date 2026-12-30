@@ -31,11 +31,12 @@ node index.js
 
 The backend server will run at: http://localhost:5006
 
-### 3. Set up the Frontend
+### 2. Set up the Frontend
 
 Open a frontend integrated terminal:
 
 npm install
+
 npm run dev
 
 Open the URL provided by Vite (usually http://localhost:5173).
